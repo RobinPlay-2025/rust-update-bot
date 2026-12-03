@@ -1,12 +1,12 @@
 {
-  "rust_server": "26921919",
-  "rust_client": "26898638",
-  "oxide": "2.0.7925",
-  "carbon": "2.0.267",
+  "rust_server": "27096015",
+  "rust_client": "27094037",
+  "oxide": "2.0.7974",
+  "carbon": "2.0.268",
   "carbon_hooks": {
     "public": {
       "fingerprint": "3dc6031ca15eb9c5",
-      "protocol": "2026.11.23.2"
+      "protocol": "2026.12.03.0"
     },
     "staging": {
       "fingerprint": "b989b7067a6539b6",
