@@ -1,7 +1,7 @@
 {
-  "rust_server": "27466794",
-  "rust_client": "27467761",
-  "oxide": "2.0.8115",
+  "rust_server": "27502668",
+  "rust_client": "27503607",
+  "oxide": "2.0.8159",
   "carbon": "2.0.271",
   "carbon_hooks": {
     "public": {
